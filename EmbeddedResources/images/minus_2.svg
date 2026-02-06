@@ -1,0 +1,12 @@
+<svg width="32" height="32">
+<path d="M16,16 L16,1 A15,15 0 1,1 1,16 z"
+	style="fill:#00ff00;
+		fill-opacity: 1;
+		stroke:black;
+		stroke-width: 1"/>
+<path d="M16,16 L16,1 A15,15 0 0,0 1,16 z"
+	style="fill:#ff0000;
+		fill-opacity: 1;
+		stroke:black;
+		stroke-width: 1"/>
+</svg>

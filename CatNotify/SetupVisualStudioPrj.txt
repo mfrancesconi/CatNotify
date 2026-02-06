@@ -1,0 +1,22 @@
+﻿Dalla Shell di amministrazione dei pacchetti di Visual Studio:
+
+Install-Package Microsoft.Toolkit.Uwp.Notifications
+Install-Package Microsoft.Windows.SDK.Contracts
+Install-Package HtmlAgilityPack
+
+Vai su Project → Manage NuGet Packages.
+Cerca System.Resources.Extensions.
+Installa la versione compatibile con il tuo target framework (per .NET 8, scegli la più recente).
+
+In Visual Studio: Project → Add Reference… → COM.
+Cerca e seleziona Windows Script Host Object Model.
+Conferma. Visual Studio genererà l’assembly Interop.IWshRuntimeLibrary.
+
+In EmbeddedResources:
+Project → Manage NuGet Packages…
+Browse → cerca WindowsInput
+Install
+
+----
+
+Nella carella Deploy del progetto CatNotify c'è il file con i settings che viene copiato a termine build nella folder degli eseguibili (CatSettings.settings non hanno per default valori sensibili)

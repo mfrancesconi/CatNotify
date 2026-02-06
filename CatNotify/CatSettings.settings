@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="CatNotify" GeneratedClassName="CatSettings">
+  <Profiles />
+  <Settings>
+    <Setting Name="BuonoPastoPrice" Type="System.Single" Scope="User">
+      <Value Profile="(Default)">7.1</Value>
+    </Setting>
+    <Setting Name="DefaultAddedWorkingTime" Type="System.TimeSpan" Scope="User">
+      <Value Profile="(Default)">00:00:00</Value>
+    </Setting>
+    <Setting Name="EnableFinalAlertBaloon" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="Hire_date" Type="System.DateTime" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Password" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="PollingInterval_ms" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">15000</Value>
+    </Setting>
+    <Setting Name="ShowCurrentWeekInfo" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="SiteUrl" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://presenze.telit.com/presenze/infopoint.exe?f=s_cart_p&amp;matricola=0000000567&amp;azienda=0000000001&amp;periodo={1}-{2}&amp;Username={0}&amp;password={3}</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

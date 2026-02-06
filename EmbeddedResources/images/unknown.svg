@@ -1,0 +1,5 @@
+<svg width="32" height="32">
+<circle cx="16" cy="16" r="15" stroke="black" stroke-width="1" fill="#bbbbbb" />
+<text x="7" y="29" style="font-size :34; font-family: Fantasy; font-weight: bold;">?</text>
+<!--<line x1="10" y1="16" x2="22" y2="16" style="stroke:rgb(255,0,0);stroke-width:2" />-->
+</svg>

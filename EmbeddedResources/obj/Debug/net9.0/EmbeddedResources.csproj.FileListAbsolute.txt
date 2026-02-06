@@ -1,0 +1,16 @@
+C:\Work\CatNotifySolution\EmbeddedResources\bin\Debug\net9.0\EmbeddedResources.deps.json
+C:\Work\CatNotifySolution\EmbeddedResources\bin\Debug\net9.0\EmbeddedResources.dll
+C:\Work\CatNotifySolution\EmbeddedResources\bin\Debug\net9.0\EmbeddedResources.pdb
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.AssemblyInfoInputs.cache
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.AssemblyInfo.cs
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.csproj.CoreCompileInputs.cache
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.dll
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\refint\EmbeddedResources.dll
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.pdb
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\ref\EmbeddedResources.dll
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.BrowserPage.resources
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.Resource.resources
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.SetTimeForm.resources
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.csproj.GenerateResource.cache
+C:\Work\CatNotifySolution\EmbeddedResources\obj\Debug\net9.0\EmbeddedResources.csproj.AssemblyReference.cache

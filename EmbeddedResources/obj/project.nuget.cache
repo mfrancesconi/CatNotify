@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "d4B2QNYRIR4=",
+  "success": true,
+  "projectFilePath": "C:\\Work\\CatNotifySolution\\EmbeddedResources\\EmbeddedResources.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MauroFr\\.nuget\\packages\\system.collections.immutable\\10.0.1\\system.collections.immutable.10.0.1.nupkg.sha512",
+    "C:\\Users\\MauroFr\\.nuget\\packages\\system.formats.nrbf\\10.0.1\\system.formats.nrbf.10.0.1.nupkg.sha512",
+    "C:\\Users\\MauroFr\\.nuget\\packages\\system.reflection.metadata\\10.0.1\\system.reflection.metadata.10.0.1.nupkg.sha512",
+    "C:\\Users\\MauroFr\\.nuget\\packages\\system.resources.extensions\\10.0.1\\system.resources.extensions.10.0.1.nupkg.sha512",
+    "C:\\Users\\MauroFr\\.nuget\\packages\\windowsinput\\6.4.1\\windowsinput.6.4.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatNotify", "CatNotify\CatNotify.csproj", "{5EFFF13F-FF51-42CF-B31F-4FFAD491F0AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmbeddedResources", "EmbeddedResources\EmbeddedResources.csproj", "{6D2ADEFB-3DDC-4CB9-8D27-24752451963E}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "CatNotifyInstaller", "CatNotifyInstaller\CatNotifyInstaller.vdproj", "{44233D52-2021-A68E-937A-913F1542D51E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5EFFF13F-FF51-42CF-B31F-4FFAD491F0AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EFFF13F-FF51-42CF-B31F-4FFAD491F0AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EFFF13F-FF51-42CF-B31F-4FFAD491F0AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EFFF13F-FF51-42CF-B31F-4FFAD491F0AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D2ADEFB-3DDC-4CB9-8D27-24752451963E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D2ADEFB-3DDC-4CB9-8D27-24752451963E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D2ADEFB-3DDC-4CB9-8D27-24752451963E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D2ADEFB-3DDC-4CB9-8D27-24752451963E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44233D52-2021-A68E-937A-913F1542D51E}.Debug|Any CPU.ActiveCfg = Debug
+		{44233D52-2021-A68E-937A-913F1542D51E}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F2395EB-F955-4585-8B82-70041BF0715F}
+	EndGlobalSection
+EndGlobal
